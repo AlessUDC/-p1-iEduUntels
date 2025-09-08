@@ -6,3 +6,10 @@ The name of the institution used in this project is real, and it is expected tha
 
 -- This project can receive logic and design improvements as a final contribution.
 [es:Este proyecto puede recibir mejoras de lógica y diseño como aportación final.]
+
+Este proyecto incluye credenciales de demostración:
+- Usuario de estudiante: alumnoiedu@untels.edu.pe
+- Contraseña: 123456
+
+- Usuario de profesor: profesoriedu@untels.edu.pe
+- Contraseña: 456789
