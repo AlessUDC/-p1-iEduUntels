@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iEduUntels - Mis Clases Alumno</title>
+    <link rel="icon" type="image/x-icon" href="img/iE-icono.ico">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="header-nav">
+        <header>
+            <div class="header-container">
+                <div class="logo">
+                    <img class="logo-untels-img" src="img/untels-logo.png" alt="logo untels">
+                </div>
+                
+                <div class="user-controls">
+                    <div class="notification-bell">
+                        <svg fill="#ffffff" width="25px" height="25px" viewBox="-1.5 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m19.945 15.512c-.8-.786-1.619-1.6-1.619-5.44-.005-3.881-2.832-7.101-6.539-7.717l-.046-.006c.165-.237.263-.531.263-.848 0-.828-.672-1.5-1.5-1.5s-1.5.672-1.5 1.5c0 .317.098.611.266.853l-.003-.005c-3.753.623-6.579 3.843-6.584 7.723v.001c0 3.84-.822 4.655-1.619 5.44-.653.577-1.062 1.417-1.062 2.352 0 1.732 1.404 3.135 3.135 3.135h.007 4.36c0 1.657 1.343 3 3 3s3-1.343 3-3h4.363.007c1.732 0 3.135-1.404 3.135-3.135 0-.935-.409-1.775-1.059-2.349l-.003-.003zm-9.441 6.613c-.621-.001-1.124-.504-1.125-1.125h2.251c-.001.621-.505 1.125-1.126 1.125zm7.36-3.376h-14.726c-.487-.003-.881-.398-.881-.886 0-.243.098-.463.256-.623 1.34-1.34 2.418-2.612 2.418-7.17 0-3.077 2.495-5.572 5.572-5.572s5.572 2.495 5.572 5.572c0 4.578 1.089 5.84 2.418 7.17.158.16.256.38.256.623 0 .488-.394.883-.881.886z"/></svg>
+                        <!--Image de user con codigo svg-->
+
+                        <div class="notification-count"><span>3</span></div>
+                        
+                    </div>
+
+                    <div class="user-profile">
+                        <div class="profile-pic">
+                            <img class="user-icono" src="https://lh3.googleusercontent.com/a/ACg8ocKDYc4rbefqPuGThCPBI-revs1SmVryi_my46khPTaRpgK4Ooo=s288-c-no" alt="imagen usuario" width="30px" height="30px">
+                            
+                        </div>
+                        <p class="user-name">Paolo A. Ursua</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+        
+        <nav>
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a class="link-inicio" href="alumno-index.html">Inicio</a></li>
+                    <li><a class="link-clases active-link" href="a-clases.html">Clases</a></li>
+                    <li><a class="link-recursos" href="a-recursos.html">Recursos</a></li>
+                    <li><a class="link-evaluacion-interactiva" href="a-evaluacion-interactiva.html">Evaluación Interactiva</a></li>
+                    <li><a class="link-foros-preguntas" href="a-foros-preguntas.html">Foros y Preguntas</a></li>
+                </ul>
+
+            </div>
+
+        </nav>
+
+    </div>      <!-- HEADER NAV -->
+    
+
+    <main>
+        <section class="section refresh">
+            <div class="page-title">
+                <h1>Mis Clases</h1>
+            </div>
+            
+            <!-- Vista de horario semanal -->
+            <div class="schedule-view">
+                <div class="schedule-header">
+                    <div class="schedule-title"><span>Horario Semanal</span></div>
+                    <div class="view-toggle">
+                        <button class="toggle-btn active"><span>Semana</span></button>
+                        <button class="toggle-btn"><span>Día</span></button>
+                        <button class="toggle-btn"><span>Mes</span></button>
+                    </div>
+                </div>
+                
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                            <th>Sábado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-slot"><span>8:00 - 9:40</span></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Estadística General</span></div>
+                                <div class="slot-room"><span>Aula A1-3</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Dibujo Técnico</span></div>
+                                <div class="slot-room"><span>Aula C2-2B</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Microprocesadores</span></div>
+                                <div class="slot-room"><span>Aula A1-1</span></div>
+                            </td>
+                            <td></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Base de Datos</span></div>
+                                <div class="slot-room"><span>Aula A2-3</span></div>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot"><span>9:40 - 11:20</span></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Estadística General</span></div>
+                                <div class="slot-room"><span>Aula A1-3</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Dibujo Técnico</span></div>
+                                <div class="slot-room"><span>Aula C2-2B</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Microprocesadores</span></div>
+                                <div class="slot-room"><span>Aula A1-1</span></div>
+                            </td>
+                            <td></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Base de Datos</span></div>
+                                <div class="slot-room"><span>Aula A2-3</span></div>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot"><span>13:50 - 16:20</span></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Física II</span></div>
+                                <div class="slot-room"><span>Aula B3-8</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Cálculo III</span></div>
+                                <div class="slot-room"><span>Aula B1-11</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Téc. Comunicación</span></div>
+                                <div class="slot-room"><span>Aula B2-9</span></div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-slot"><span>16:20 - 18:00</span></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Física II</span></div>
+                                <div class="slot-room"><span>Aula B3-8</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Cálculo III</span></div>
+                                <div class="slot-room"><span>Aula B1-11</span></div>
+                            </td>
+                            <td class="class-slot">
+                                <div class="slot-title"><span>Téc. Comunicación</span></div>
+                                <div class="slot-room"><span>Aula B2-9</span></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Grid de clases -->
+            <div class="classes-grid">
+                <!-- Clase 1 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="class-icon">
+                            <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                                width="25px" height="25px" viewBox="0 0 32 32" enable-background="new 0 0 32 32" xml:space="preserve">
+                            <path fill="#FFD561" d="M28,26L5,6v20h2v-2h1v2h2v-2h1v2h2v-2h1v2h2v-2h1v2h2v-2h1v2h2v-2h1v2h2v-1h1v1H28z M8.12,12.18
+                                c0.17-0.21,0.49-0.24,0.7-0.06l2.5,2.08c0.21,0.18,0.24,0.49,0.07,0.7c-0.1,0.12-0.25,0.18-0.39,0.18c-0.11,0-0.23-0.03-0.32-0.11
+                                l-2.5-2.09C7.97,12.71,7.94,12.39,8.12,12.18z M8,22v-6.22L15.35,22H8z M20.88,22.82C20.79,22.94,20.64,23,20.5,23
+                                c-0.11,0-0.23-0.04-0.32-0.12l-6.77-5.64c-0.21-0.17-0.24-0.49-0.06-0.7c0.17-0.21,0.49-0.24,0.7-0.07l6.771,5.65
+                                C21.03,22.29,21.06,22.61,20.88,22.82z"/>
+                            <g>
+                                <path fill="#000000" d="M7,13.62V23h11.08L7,13.62z M8,15.78L15.35,22H8V15.78z"/>
+                            </g>
+                            <path fill="#000000" d="M28.64,25.23l-24-20C4.46,5.08,4.23,5,4,5C3.86,5,3.71,5.03,3.58,5.09C3.23,5.26,3,5.61,3,6v20
+                                c0,0.55,0.45,1,1,1h24c0.42,0,0.8-0.26,0.94-0.66C29.08,25.95,28.96,25.5,28.64,25.23z M25,26v-1h-1v1h-2v-1h-1v1h-2v-1h-1v1h-2v-1
+                                h-1v1h-2v-1h-1v1h-2v-1H9v1H7v-1H6v1H4V6l24,20H25z"/>
+                            </svg>
+                        </div>
+
+                        <div class="class-status status-active"><span>En curso</span></div>
+
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Cálculo III</span></div>
+                        <div class="class-instructor"><span>Prof. Alejandro Magno</span></div>
+                        <div class="class-description">
+                            <p>Cálculo de varias variables y sus aplicaciones.</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>13:50 - 16:20</span></div>
+                                <div class="schedule-day"><span>Viernes</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>150 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>65%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%;"></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Entrar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Detalles</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+                <!-- Clase 2 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="class-icon">
+                            <svg width="25px" height="25px" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--fxemoji" preserveAspectRatio="xMidYMid meet">
+                            <path fill="#332A22" d="M406.184 440.532h-30.485l-8.162-28.437c38.799-34.725 59.212-89.603 49.113-146.445c-11.015-61.998-55.3-109.306-109.959-125.175l-4.371 38c38.495 13.355 69.183 47.73 77.078 92.167c6.473 36.435-3.785 71.784-25.069 97.558c-9.009-19.662-29.524-33.403-53.404-33.403c-16.383 0-31.178 6.474-41.768 16.881l-.005-.001l-.05.057a56.841 56.841 0 0 0-5.137 5.793l-73.6 83.006H91.821c-6.6 0-12 5.4-12 12v33.817c0 6.6 5.4 12 12 12h314.363c6.6 0 12-5.4 12-12v-33.817c0-6.601-5.4-12.001-12-12.001z"></path>
+                            <path fill="#332A22" d="M204.645 331.396l-29.401-21.825l26.325-54.864l47.971 35.611l-44.895 41.078zm207.798-265.78l-43.136-32.021l-43.077 58.03l43.136 32.021l43.077-58.03z"></path>
+                            <path fill="#5381B9" d="M175.797 446.474l-67.64-54.124a4.514 4.514 0 0 1-.702-6.325l9.839-12.296a4.514 4.514 0 0 1 6.325-.702l67.64 54.124a4.514 4.514 0 0 1 .702 6.325l-9.839 12.296a4.512 4.512 0 0 1-6.325.702zm36.285-31.735l10.453-13.012c3.1-3.859 2.479-9.553-1.38-12.653l-95.078-76.379c-3.859-3.1-9.553-2.479-12.653 1.38l-10.453 13.012c-3.1 3.859-2.479 9.553 1.38 12.653l95.078 76.379c3.859 3.1 9.553 2.479 12.653-1.38zM422.419 81.682l8.29-11.168c2.459-3.312 1.76-8.034-1.552-10.492l-59.139-43.901c-3.312-2.459-8.034-1.76-10.492 1.552l-8.29 11.168c-2.459 3.312-1.76 8.034 1.552 10.492l59.139 43.901c3.311 2.459 8.033 1.761 10.492-1.552zm-157.67 230.182l126.726-170.713c3.934-5.299 2.817-12.854-2.483-16.788l-68.935-51.172c-5.299-3.934-12.854-2.817-16.788 2.483L176.543 246.387c-3.934 5.299-2.817 12.854 2.483 16.788l68.935 51.172c5.299 3.934 12.854 2.817 16.788-2.483z"></path>
+                            <circle fill="#332A22" cx="352.548" cy="193.769" r="38.573"></circle></svg>
+                        </div>
+                        <div class="class-status status-upcoming"><span>Próxima</span></div>
+                        
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Física II</span></div>
+                        <div class="class-instructor"><span>Prof. Manco Chavez J.</span></div>
+                        <div class="class-description">
+                            <p>Estudio de los fenómenos físicos y sus principios fundamentales.</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>13:50 - 16:20</span></div>
+                                <div class="schedule-day"><span>Jueves</span></div>
+
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>150 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>30%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%;"></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Recordatorio</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Materiales</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- Clase 3 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <div class="class-icon">
+                            <svg width="25px" viewBox="0 0 489.366 489.366" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve">
+                            <path style="fill:#00FFCE;" d="M11.811,321.152c-3.017,0-6.042-1.15-8.35-3.458c-4.616-4.616-4.616-12.091,0-16.707l108.434-108.434
+                                l46.434,46.434L263.558,133.76l70.152,70.152L456.377,81.237c4.624-4.616,12.107-4.616,16.715,0c4.608,4.616,4.608,12.091,0,16.707
+                                L333.71,237.318l-70.152-70.152L158.33,272.402l-46.434-46.434l-91.719,91.727C17.861,320.002,14.844,321.152,11.811,321.152z"/>
+                            <path style="fill:#06BCB7;" d="M456.377,97.644L333.71,220.304l-70.152-70.152L158.33,255.395l-46.434-46.434L3.462,317.395
+                                c-0.055,0.047-0.063,0.11-0.102,0.142c0.039,0.047,0.047,0.11,0.102,0.158c2.308,2.308,5.333,3.458,8.35,3.458
+                                c3.033,0,6.049-1.15,8.365-3.458l91.727-91.727l46.434,46.434l105.228-105.228l70.152,70.152L473.1,97.936
+                                c0.039-0.047,0.063-0.11,0.102-0.158c-0.039-0.032-0.063-0.095-0.102-0.142C468.492,93.028,461.001,93.028,456.377,97.644z"/>
+                            <polygon style="fill:#A8C5C6;" points="429.139,72.044 409.738,72.044 409.738,91.461 "/>
+                            <g>
+                                <polygon style="fill:#BC0F45;" points="409.738,195.751 409.738,423.891 459.63,423.891 459.63,145.875 "/>
+                                <polygon style="fill:#BC0F45;" points="333.71,271.779 312.584,250.646 312.584,423.891 362.476,423.891 362.476,243.013 "/>
+                            </g>
+                            <g>
+                                <polygon style="fill:#007f62;" points="333.71,167.473 362.476,138.707 362.476,72.044 312.584,72.044 312.584,146.339 "/>
+                                <polygon style="fill:#007f62;" points="263.558,97.321 265.322,99.078 265.322,72.044 215.43,72.044 215.43,145.441 "/>
+                            </g>
+                            <polygon style="fill:#BC0F45;" points="263.558,201.628 215.43,249.756 215.43,423.891 265.322,423.891 265.322,203.384 "/>
+                            <polygon style="fill:#007f62;" points="158.33,202.549 168.168,192.719 168.168,72.044 118.276,72.044 118.276,162.503 "/>
+                            <polygon style="fill:#BC0F45;" points="158.33,306.863 118.276,266.817 118.276,423.891 168.168,423.891 168.168,297.033 "/>
+                            <polygon style="fill:#007f62;" points="71.014,197.012 71.014,72.044 21.122,72.044 21.122,246.904 "/>
+                            <polygon style="fill:#BC0F45;" points="21.122,351.21 21.122,423.891 71.014,423.891 71.014,301.318 "/>
+                            <path style="fill:#00FFCE;" d="M473.612,154.09c-8.696,0-15.754-7.05-15.754-15.754V96.983h-41.354
+                                c-8.704,0-15.754-7.05-15.754-15.754c0-8.696,7.05-15.754,15.754-15.754h72.862v72.862
+                                C489.366,147.04,482.308,154.09,473.612,154.09z"/>
+                            <path style="fill:#06BCB7;" d="M400.947,79.212c-0.079,0.677-0.197,1.323-0.197,2.016c0,8.704,7.05,15.754,15.754,15.754h41.354
+                                v41.354c0,8.704,7.058,15.754,15.754,15.754c0.693,0,1.355-0.11,2.016-0.197c0.095-0.662,0.197-1.323,0.197-2.016V79.015h-72.862
+                                C402.271,79.015,401.609,79.134,400.947,79.212z"/>
+                            </svg>
+
+                        </div>
+
+                        <div class="class-status status-completed"><span>Completada</span></div>
+
+                    </div>
+
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Estadística General</span></div>
+                        <div class="class-instructor"><span>Prof. Terrones D.</span></div>
+                        <div class="class-description">
+                            <p>Análisis estadístico de datos y probabilidades.</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>8:00 - 10:30</span></div>
+                                <div class="schedule-day"><span>Lunes</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>150 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>100%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Repasar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Calificación</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- Clase 4 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <div class="class-icon">
+                            <svg width="25px" height="25px" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--fxemoji" preserveAspectRatio="xMidYMid meet">
+                            <path fill="#FF6E83" d="M462.555 51.464c-27.492-27.492-58.857-40.701-70.055-29.503l-75.72 75.72l99.558 99.558l75.72-75.72c11.198-11.198-2.011-42.562-29.503-70.055z"></path>
+                            <path fill="#BFBCAF" d="M414.557 99.462c-31.367-31.367-67.151-46.437-79.927-33.661l-77.54 77.54L370.678 256.93l77.54-77.54c12.776-12.776-2.294-48.561-33.661-79.928z"></path>
+                            <path fill="#2B2622" d="M115.545 449.979L47.25 479.683c-4.97 2.162-10.752-.115-12.913-5.085a9.863 9.863 0 0 1 0-7.828l29.705-68.295c8.622-19.823 31.681-28.903 51.504-20.281c19.823 8.622 28.903 31.681 20.281 51.504c-4.102 9.429-11.55 16.462-20.282 20.281z"></path>
+                            <path fill="#FFD469" d="M403.416 223.955c.073-.104.147-.208.216-.315c9.851-14.117-5.223-48.099-35.188-78.064c-29.966-29.966-63.949-45.039-78.065-35.187c-.105.068-.208.141-.311.213c-.127.094-.259.183-.383.281c-.348.268-.688.551-1.007.87l-.161.161h-.001v.001L108.477 291.954s-50.978 126.152-31.77 145.359s145.359-31.77 145.359-31.77l180.2-180.2c.319-.319.603-.659.871-1.008c.097-.123.185-.254.279-.38z"></path><path fill="#E5AA6E" d="M108.477 291.954l-4.002 24.94c-.589 3.668 2.588 6.835 6.254 6.237l17.873-2.919c3.53-.576 6.647 2.349 6.296 5.908l-1.99 20.174c-.349 3.542 2.737 6.461 6.253 5.915l18.063-2.802c3.693-.573 6.853 2.66 6.195 6.339l-3.09 17.282c-.636 3.559 2.309 6.739 5.906 6.376l20.33-2.05c3.43-.346 6.314 2.542 5.963 5.971l-2.096 20.51c-.361 3.529 2.696 6.455 6.206 5.941l25.871-3.79l-145.8 61.009c11.631-11.631-18.485-41.748-30.117-30.117l61.885-144.924z"></path><path fill="#FFB636" d="M145.892 298.543a6.79 6.79 0 0 1-4.801-11.591l150.356-150.356a6.79 6.79 0 0 1 9.602 9.603L150.693 296.554a6.766 6.766 0 0 1-4.801 1.989zm43.211 36.421l150.355-150.356a6.79 6.79 0 1 0-9.602-9.603L179.5 325.362a6.79 6.79 0 0 0 9.603 9.602zm38.41 38.409l150.355-150.355a6.79 6.79 0 1 0-9.602-9.603L217.91 363.771a6.79 6.79 0 0 0 9.603 9.602z"></path>
+                            </svg>
+                        </div>
+
+                        <div class="class-status status-upcoming"><span>Próxima</span></div>
+
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Dibujo Técnico</span></div>
+                        <div class="class-instructor"><span>Prof. Ochoa Carbajal N.</span></div>
+                        <div class="class-description">
+                            <p>Fundamentos del dibujo técnico y representación gráfica.</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>8:00 - 10:30</span></div>
+                                <div class="schedule-day"><span>Martes</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>150 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>15%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%;"></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Preparar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Lecturas</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- Clase 5 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <div class="class-icon">
+                            <svg width="25px" height="25px" viewBox="0 0 24 24" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+                            <g transform="translate(0 -1028.4)">
+                            <path d="m3 1043.4v2.9 0.4 0.1c-0.0039 0 0 0 0 0.1 0 2.4 4.0294 4.5 9 4.5 4.971 0 9-2.1 9-4.5v-0.2-0.3-3h-18z" fill="#95a5a6"/>
+                            <path d="m21 5c0 2.2091-4.029 4-9 4-4.9706 0-9-1.7909-9-4s4.0294-4 9-4c4.971 0 9 1.7909 9 4z" transform="translate(0 1038.4)" fill="#bdc3c7"/>
+                            <path d="m3.0625 1046.9c-0.046 0.1-0.0625 0.3-0.0625 0.5 0 2.2 4.0294 4 9 4 4.971 0 9-1.8 9-4 0-0.2-0.017-0.4-0.062-0.5-0.554 1.9-4.349 3.5-8.938 3.5-4.5894 0-8.3837-1.6-8.9375-3.5z" fill="#7f8c8d"/>
+                            <path d="m3 1038.4v2.9 0.4 0.1c-0.0039 0 0 0 0 0.1 0 2.4 4.0294 4.5 9 4.5 4.971 0 9-2.1 9-4.5v-0.2-0.3-3h-18z" fill="#95a5a6"/>
+                            <path d="m21 5c0 2.2091-4.029 4-9 4-4.9706 0-9-1.7909-9-4s4.0294-4 9-4c4.971 0 9 1.7909 9 4z" transform="translate(0 1033.4)" fill="#bdc3c7"/>
+                            <path d="m3.0625 1041.9c-0.046 0.1-0.0625 0.3-0.0625 0.5 0 2.2 4.0294 4 9 4 4.971 0 9-1.8 9-4 0-0.2-0.017-0.4-0.062-0.5-0.554 1.9-4.349 3.5-8.938 3.5-4.5894 0-8.3837-1.6-8.9375-3.5z" fill="#7f8c8d"/>
+                            <path d="m3 1033.4v2.9 0.4 0.1c-0.0039 0 0 0 0 0.1 0 2.4 4.0294 4.5 9 4.5 4.971 0 9-2.1 9-4.5v-0.2-0.3-3h-18z" fill="#95a5a6"/>
+                            <path d="m3.0625 1036.9c-0.046 0.1-0.0625 0.3-0.0625 0.5 0 2.2 4.0294 4 9 4 4.971 0 9-1.8 9-4 0-0.2-0.017-0.4-0.062-0.5-0.554 1.9-4.349 3.5-8.938 3.5-4.5894 0-8.3837-1.6-8.9375-3.5z" fill="#7f8c8d"/>
+                            <path d="m12 1043.4v8c4.971 0 9-2.1 9-4.5v-0.2-0.3-3h-9z" fill="#bdc3c7"/>
+                            <g transform="translate(0,5)">
+                            <path d="m12 6v8c4.971 0 9-1.791 9-4 0-2.2091-4.029-4-9-4z" transform="translate(0 1028.4)" fill="#ecf0f1"/>
+                            <path d="m12 5v8c4.971 0 9-2.015 9-4.5v-0.1875-0.3125-3h-9z" transform="translate(0 1028.4)" fill="#bdc3c7"/>
+                            <path d="m20.938 8.5c-0.554 1.973-4.349 3.5-8.938 3.5v1c4.971 0 9-1.791 9-4 0-0.1694-0.017-0.3362-0.062-0.5z" transform="translate(0 1028.4)" fill="#95a5a6"/>
+                            </g>
+                            <path d="m12 6v8c4.971 0 9-1.791 9-4 0-2.2091-4.029-4-9-4z" transform="translate(0 1028.4)" fill="#ecf0f1"/>
+                            <path d="m12 5v8c4.971 0 9-2.015 9-4.5v-0.1875-0.3125-3h-9z" transform="translate(0 1028.4)" fill="#bdc3c7"/>
+                            <path d="m20.938 8.5c-0.554 1.973-4.349 3.5-8.938 3.5v1c4.971 0 9-1.791 9-4 0-0.1694-0.017-0.3362-0.062-0.5z" transform="translate(0 1028.4)" fill="#95a5a6"/>
+                            <path d="m20.938 1046.9c-0.554 1.9-4.349 3.5-8.938 3.5v1c4.971 0 9-1.8 9-4 0-0.2-0.017-0.4-0.062-0.5z" fill="#95a5a6"/>
+                            <path d="m21 5c0 2.2091-4.029 4-9 4-4.9706 0-9-1.7909-9-4s4.0294-4 9-4c4.971 0 9 1.7909 9 4z" transform="translate(0 1028.4)" fill="#bdc3c7"/>
+                            </g>
+                            </svg>
+
+                        </div>
+
+                        <div class="class-status status-upcoming"><span>Próxima</span></div>
+
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Base de Datos</span></div>
+                        <div class="class-instructor"><span>Prof. Alejandro Magno</span></div>
+                        <div class="class-description">
+                            <p>Diseño e implementación de bases de datos relacionales.</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>8:00 - 11:20</span></div>
+                                <div class="schedule-day"><span>Viernes</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>200 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>40%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%;"></div>
+
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Preparar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Ejercicios</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+                <!-- Clase 6 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <div class="class-icon">
+                            <svg fill="#000000" width="25px" height="25px" viewBox="0 0 24 24" id="processor" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+                            <path id="secondary" d="M17,6H7A1,1,0,0,0,6,7V17a1,1,0,0,0,1,1H17a1,1,0,0,0,1-1V7A1,1,0,0,0,17,6Zm-3,8H10V10h4Z" style="fill: rgb(44, 169, 188); stroke-width: 2;"></path>
+                            <path id="primary" d="M12,6V3m4,3V4M8,6V4m10,8h3m-3,4h2M18,8h2M12,18v3M8,18v2m8-2v2M6,12H3M6,8H4m2,8H4m14,1V7a1,1,0,0,0-1-1H7A1,1,0,0,0,6,7V17a1,1,0,0,0,1,1H17A1,1,0,0,0,18,17Zm-4-7H10v4h4Z" style="fill: none; stroke: rgb(0, 0, 0); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2;"></path>
+                            </svg>
+
+                        </div>
+
+                        <div class="class-status status-active">En curso</div>
+
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title">Microprocesadores</div>
+                        <div class="class-instructor">Prof. Alejandro Magno</div>
+                        <div class="class-description">
+                            <p>Arquitectura y programación de microprocesadores</p>
+
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>8:00 - 11:20</span></div>
+                                <div class="schedule-day"><span>Miércoles</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>200 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>55%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 55%;"></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Continuar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Prácticas</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                
+                <!-- Clase 7 -->
+                <div class="class-card">
+                    <div class="class-header" style="background: linear-gradient(135deg, #ff9a9e, #fad0c4);">
+                        <div class="class-icon">
+                            <svg width="20px" height="20px" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" fill="#C0392B" d="M6 100h88a6 6 0 0 0 6-6V6a6 6 0 0 0-6-6H6a6 6 0 0 0-6 6v88a6 6 0 0 0 6 6z"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" fill="#E74C3C" d="M100 30h-.025a5.5 5.5 0 0 0-5.475-5H6.25C2.937 25 0 22.314 0 19V6a6 6 0 0 1 6-6h88c3.313 0 6 2.687 6 6.001V30z"/><path opacity=".15" fill-rule="evenodd" clip-rule="evenodd" d="M5 100h2V0H5v100z"/><path opacity=".15" fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" d="M7 100h2V0H7v100z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" d="M100 10.001a5 5 0 0 0-5-5H7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h87a6 6 0 0 1 6 6v-15h-.101c.066-.323.101-.658.101-1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#95A5A6" d="M100 15.423v-3.921s.183-4-5-4H5v2h89a5.995 5.995 0 0 1 5.98 5.616c-.107-1-.789-3.615-4.98-3.615H5v2h89a5.995 5.995 0 0 1 5.98 5.616c-.107-1.001-.789-3.616-4.98-3.616H5v2h89a6 6 0 0 1 6 6v-8.08z" opacity=".2"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#2980B9" d="M80 100h10V25H80v75z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#3498DB" d="M80 25.007h10V0H80v25.007z"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M82 100h2V0h-2v100zM86 0v100h2V0h-2z" opacity=".1"/></svg>
+
+                        </div>
+
+                        <div class="class-status status-upcoming"><span>Próxima</span></div>
+
+                    </div>
+
+                    <div class="class-content">
+                        <div class="class-title"><span>Téc. Comunicación</span></div>
+                        <div class="class-instructor"><span>Prof. Adauto</span></div>
+                        <div class="class-description">
+                            <p>Técnicas de comunicación oral y escrita.</p>
+                        </div>
+                        
+                        <div class="class-info">
+                            <div class="class-schedule">
+                                <div class="schedule-time"><span>13:50 - 18:00</span></div>
+                                <div class="schedule-day"><span>Sábado</span></div>
+                            </div>
+                            <div class="class-duration">
+                                <div class="duration-time"><span>250 min</span></div>
+                                <div class="duration-label"><span>Duración</span></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-progress">
+                            <div class="progress-label">
+                                <div class="progress-text"><span>Progreso</span></div>
+                                <div class="progress-percentage"><span>20%</span></div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 20%;"></div>
+                            </div>
+
+                        </div>
+                        
+                        <div class="class-actions">
+                            <button class="class-btn btn-primary">
+                                <span>Preparar</span>
+                            </button>
+                            <button class="class-btn btn-secondary">
+                                <span>Tareas</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    
+    <!-- Modal de clase (oculto por defecto) -->
+    <div class="modal-backdrop class-modal" style="display: none;">
+        <div class="modal">
+            <div class="class-modal-header">
+                <div>
+                    <div class="class-modal-title"><span>Álgebra Lineal - Matrices</span></div>
+                    <div class="class-modal-subtitle"><span>Prof. García | Matemáticas</span></div>
+                </div>
+                <button class="close-modal">&times;</button>
+            </div>
+            
+            <div class="class-modal-body">
+                <div class="class-tabs">
+                    <button class="class-tab active">Información</button>
+                    <button class="class-tab">Materiales</button>
+                    <button class="class-tab">Tareas</button>
+                    <button class="class-tab">Participantes</button>
+                </div>
+                
+                <div class="tab-content active">
+                    <p>Esta clase se enfoca en los conceptos fundamentales de las matrices y su aplicación en la resolución de sistemas de ecuaciones lineales. Exploraremos operaciones matriciales, determinantes, y métodos de solución como la eliminación gaussiana.</p>
+                    
+                    <div class="class-info" style="margin: 20px 0;">
+                        <div class="class-schedule">
+                            <div class="schedule-time">10:00 AM - 11:30 AM</div>
+                            <div class="schedule-day">Lunes y Jueves</div>
+                        </div>
+                        <div class="class-duration">
+                            <div class="duration-time">90 min</div>
+                            <div class="duration-label">por sesión</div>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-bottom: 15px;">Próximas sesiones</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: 10px; border-bottom: 1px solid var(--gray-color);">
+                            <div style="font-weight: bold;">Lunes 3 de Junio</div>
+                            <div>Tema: Operaciones con matrices</div>
+                        </li>
+                        <li style="padding: 10px; border-bottom: 1px solid var(--gray-color);">
+                            <div style="font-weight: bold;">Jueves 6 de Junio</div>
+                            <div>Tema: Determinantes y sus propiedades</div>
+                        </li>
+                        <li style="padding: 10px;">
+                            <div style="font-weight: bold;">Lunes 10 de Junio</div>
+                            <div>Tema: Sistemas de ecuaciones lineales</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

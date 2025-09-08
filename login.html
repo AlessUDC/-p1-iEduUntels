@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iEduUntels - Inicia Sesión</title>
+    <link rel="icon" type="image/x-icon" href="img/iE-icono.ico">
+    <link rel="stylesheet" href="css/login.css">
+    <!-- <link rel="stylesheet" href="css/copyc.css"> -->
+    
+</head>
+<body>
+    <div class="container-login refresh">
+        <div class="info-section">
+            <div class="container-logo-untels-mobile">
+                <img class="image-logo-untels-mobile" src="img/logo-untels-mobileview.png" alt="logo untels">
+            </div>
+            <div style="display: flex; justify-content: center;">
+                <hr>
+            </div>
+
+            <h1>iEduUntels</h1>
+
+            <p>La plataforma definitiva para la comunicación entre estudiantes y profesores.</p>
+
+            <div class="features">
+                <ul>
+                    <li>Foros de discusión en tiempo real</li>
+                    <li>Quiz interactivos tipo Kahoot</li>
+                    <li>Compartir recursos y materiales</li>
+                    <li>Comunicación directa con profesores</li>
+                    <li>Seguimiento de actividades y calificaciones</li>
+                </ul>
+
+            </div>
+
+        </div>      <!-- SECCION INFO (LADO IZQUIERDO) -->
+
+        
+        <div class="login-section">
+            <h2>Iniciar Sesión</h2>
+            <form id="loginForm" action="alumno-index.html" method="get">
+                <div class="role-selector">
+                    <label class="role-option active">
+                        <input type="radio" name="role" value="student" checked>
+                        <span>Estudiante</span>
+                    </label>
+                    <label class="role-option">
+                        <input type="radio" name="role" value="teacher">
+                        <span>Profesor</span>
+                    </label>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><span>Correo Electrónico</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password"><span>Contraseña</span></label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div style="display: flex; justify-content: center;">
+                    <hr>
+                </div>
+
+                <button type="submit" class="btn"><span>Entrar</span></button>
+
+                <div class="forgot-password">
+                    <a href="#">¿Olvidaste tu contraseña?</a>
+                </div>
+
+            </form>
+
+        </div>      <!-- SECCION DE LOGIN (LADO DERECHO)-->
+
+    </div>      <!-- CONTENEDOR PRINCIPAL -->
+
+
+    <script src="js/authentication-to-login.js"></script>
+    <script src="js/authentication-docente-alumno.js"></script>
+
+</body>
+</html>

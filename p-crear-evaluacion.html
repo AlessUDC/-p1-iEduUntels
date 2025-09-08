@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iEduUntels - Crear Evaluación Docente</title>
+    <link rel="icon" type="image/x-icon" href="img/iE-icono.ico">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="header-nav">
+        <header>
+            <div class="header-container">
+                <div class="logo">
+                    <img class="logo-untels-img" src="img/untels-logo.png" alt="logo untels">
+                </div>
+                
+                <div class="user-controls">
+                    <div class="notification-bell">
+                        <svg fill="#ffffff" width="25px" height="25px" viewBox="-1.5 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m19.945 15.512c-.8-.786-1.619-1.6-1.619-5.44-.005-3.881-2.832-7.101-6.539-7.717l-.046-.006c.165-.237.263-.531.263-.848 0-.828-.672-1.5-1.5-1.5s-1.5.672-1.5 1.5c0 .317.098.611.266.853l-.003-.005c-3.753.623-6.579 3.843-6.584 7.723v.001c0 3.84-.822 4.655-1.619 5.44-.653.577-1.062 1.417-1.062 2.352 0 1.732 1.404 3.135 3.135 3.135h.007 4.36c0 1.657 1.343 3 3 3s3-1.343 3-3h4.363.007c1.732 0 3.135-1.404 3.135-3.135 0-.935-.409-1.775-1.059-2.349l-.003-.003zm-9.441 6.613c-.621-.001-1.124-.504-1.125-1.125h2.251c-.001.621-.505 1.125-1.126 1.125zm7.36-3.376h-14.726c-.487-.003-.881-.398-.881-.886 0-.243.098-.463.256-.623 1.34-1.34 2.418-2.612 2.418-7.17 0-3.077 2.495-5.572 5.572-5.572s5.572 2.495 5.572 5.572c0 4.578 1.089 5.84 2.418 7.17.158.16.256.38.256.623 0 .488-.394.883-.881.886z"/></svg>
+                        <div class="notification-count">9</div>
+                    </div>
+
+                    <div class="user-profile">
+                        <div class="profile-pic">
+                            <img class="user-icono" src="img/foto-perfil-profesor-alejandro.avif" alt="imagen usuario" width="30px" height="30px">
+                        </div>
+                        <p class="user-name">Prof. Carlos Magno</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <nav>
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a class="link-inicio" href="profesor-index.html">Inicio</a></li>
+                    <li><a class="link-clases" href="p-cursos.html">Mis Cursos</a></li>
+                    <li><a class="link-recursos" href="p-recursos.html">Recursos</a></li>
+                    <li><a class="link-evaluacion-interactiva active-link" href="p-crear-evaluacion.html">Crear Evaluación</a></li>
+                    <li><a class="link-foros-preguntas" href="p-foros.html">Foros</a></li>
+                    <li><a class="link-calificaciones" href="p-calificaciones.html">Calificaciones</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <div class="evaluacion-centrado">
+            <div class="panel">
+                <div class="panel-title">Crear Nueva Evaluación</div>
+                
+                <form id="evaluation-form">
+                    <div class="form-group">
+                        <label for="evaluation-title">Título de la Evaluación</label>
+                        <input type="text" id="evaluation-title" placeholder="Ej: Examen Parcial de Cálculo III" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evaluation-course">Curso</label>
+                        <select id="evaluation-course" required>
+                            <option value="">Seleccionar curso</option>
+                            <option value="1">Cálculo III</option>
+                            <option value="2">Base de Datos</option>
+                            <option value="3">Microprocesadores</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evaluation-date">Fecha y Hora Límite</label>
+                        <input type="datetime-local" id="evaluation-date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evaluation-duration">Duración (minutos)</label>
+                        <input type="number" id="evaluation-duration" min="5" max="180" value="60" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evaluation-type">Tipo de Evaluación</label>
+                        <select id="evaluation-type" required>
+                            <option value="quiz">Cuestionario</option>
+                            <option value="exam">Examen</option>
+                            <option value="project">Proyecto</option>
+                            <option value="essay">Ensayo</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evaluation-description">Instrucciones</label>
+                        <textarea id="evaluation-description" rows="4" placeholder="Describe las instrucciones para la evaluación"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="button" class="btn" id="add-question">Añadir Pregunta</button>
+                    </div>
+                    
+                    <div id="questions-container">
+                        <!-- Las preguntas se añadirán aquí dinámicamente -->
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn">Guardar Evaluación</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+    
+    <script src="js/crear-preguntas.js"></script>
+    <script src="js/protect-simple-to-index-profesor.js"></script>
+
+</body>
+</html>
